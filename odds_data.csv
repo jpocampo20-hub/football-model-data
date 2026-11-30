@@ -1,102 +1,102 @@
 Div,Date,Time,HomeTeam,AwayTeam,B365H,B365D,B365A
-E0,2026-11-23,20:00:00,Brentford,Everton,2.41,3.4,3.07
-E0,2026-11-27,20:00:00,Nottingham Forest,Chelsea,2.73,3.52,2.5
-E0,2026-11-28,15:00:00,Manchester United,Brentford,2.02,3.79,3.44
-E0,2026-11-28,15:00:00,Leeds United,Coventry City,1.55,4.33,5.7
-E0,2026-11-28,17:30:00,Ipswich Town,Aston Villa,3.45,3.82,2.01
-E0,2026-11-29,12:00:00,Everton,Liverpool,3.49,3.61,2.01
-E0,2026-11-29,14:05:00,Fulham,Bournemouth,2.67,3.6,2.62
-E0,2026-11-29,14:05:00,Brighton and Hove Albion,Newcastle United,1.57,4.55,5.55
-E0,2026-11-29,14:05:00,Crystal Palace,Hull City,1.83,4.0,4.15
-E0,2026-11-29,14:05:00,Sunderland,Tottenham Hotspur,3.55,3.4,2.18
-E0,2026-11-29,16:30:00,Arsenal,Manchester City,1.99,3.85,3.65
-E0,2026-12-01,20:00:00,Coventry City,Ipswich Town,2.15,3.45,2.8
-E0,2026-12-02,19:30:00,Chelsea,Crystal Palace,1.66,4.5,4.8
-E0,2026-12-02,19:30:00,Hull City,Nottingham Forest,4.0,3.65,1.95
-E0,2026-12-02,19:30:00,Manchester City,Leeds United,1.5,4.1,5.0
-E0,2026-12-02,19:30:00,Liverpool,Sunderland,1.53,4.7,6.25
-E0,2026-12-02,20:15:00,Brentford,Arsenal,4.2,3.5,1.71
-E0,2026-12-02,20:15:00,Aston Villa,Everton,2.0,3.75,3.7
-E0,2026-12-02,20:15:00,Bournemouth,Brighton and Hove Albion,2.48,3.7,2.8
-E0,2026-12-02,20:15:00,Newcastle United,Manchester United,2.6,3.95,2.55
-E0,2026-12-03,20:00:00,Tottenham Hotspur,Fulham,1.85,3.85,4.25
-SP1,2026-11-23,20:00:00,Levante,Elche CF,2.2,3.42,3.47
-SP1,2026-11-27,20:00:00,Levante,Real Racing Club de Santander,2.09,3.88,3.18
-SP1,2026-11-28,13:00:00,Real Betis,Rayo Vallecano,1.56,4.45,5.4
-SP1,2026-11-28,15:15:00,Málaga,Athletic Bilbao,4.5,3.71,1.79
-SP1,2026-11-28,17:30:00,Elche CF,Atlético Madrid,5.49,4.59,1.57
-SP1,2026-11-28,20:00:00,Real Madrid,Alavés,1.15,9.0,14.5
-SP1,2026-11-29,13:00:00,Valencia,CA Osasuna,2.09,3.37,3.85
-SP1,2026-11-29,15:15:00,Deportivo La Coruña,Barcelona,11.5,7.6,1.25
-SP1,2026-11-29,17:30:00,Celta Vigo,Villarreal,2.7,3.57,2.6
-SP1,2026-11-29,20:00:00,Real Sociedad,Sevilla,2.17,3.8,3.22
-SP1,2026-11-30,20:00:00,Espanyol,Getafe,2.06,3.05,3.9
-SP1,2026-12-02,18:00:00,Real Sociedad,Real Madrid,6.4,5.2,1.4
-SP1,2026-12-02,20:30:00,Barcelona,Atlético Madrid,1.37,5.4,6.8
-SP1,2026-12-04,20:00:00,Alavés,Espanyol,1.9,3.4,4.15
-SP1,2026-12-05,13:00:00,Real Racing Club de Santander,Deportivo La Coruña,2.38,3.4,2.85
-SP1,2026-12-05,15:15:00,Rayo Vallecano,Levante,1.78,3.8,4.25
-SP1,2026-12-05,17:30:00,Villarreal,Real Sociedad,1.68,4.3,4.35
-SP1,2026-12-05,20:00:00,Barcelona,Celta Vigo,1.07,12.0,25.0
-SP1,2026-12-06,13:00:00,CA Osasuna,Elche CF,2.05,3.55,3.45
-SP1,2026-12-06,15:15:00,Athletic Bilbao,Real Madrid,4.85,4.35,1.6
-SP1,2026-12-06,17:30:00,Getafe,Valencia,2.43,3.1,3.3
-SP1,2026-12-06,20:00:00,Atlético Madrid,Real Betis,1.66,4.4,4.9
-SP1,2026-12-07,20:00:00,Sevilla,Málaga,1.42,4.1,6.25
-D1,2026-11-27,19:30:00,Werder Bremen,Borussia Monchengladbach,1.72,4.15,4.15
-D1,2026-11-28,14:30:00,1. FC Köln,Elversberg,2.0,3.75,3.4
-D1,2026-11-28,14:30:00,Hamburger SV,Bayern Munich,10.5,7.0,1.22
-D1,2026-11-28,14:30:00,SC Paderborn,FC Schalke 04,2.45,3.4,2.82
-D1,2026-11-28,14:30:00,FSV Mainz 05,Union Berlin,1.46,4.65,6.2
-D1,2026-11-28,17:30:00,VfB Stuttgart,Eintracht Frankfurt,1.7,4.5,4.0
-D1,2026-11-29,14:30:00,SC Freiburg,RB Leipzig,2.77,3.88,2.4
-D1,2026-11-29,16:30:00,TSG Hoffenheim,Augsburg,1.73,4.9,3.95
-D1,2026-11-29,18:30:00,Borussia Dortmund,Bayer Leverkusen,2.12,4.1,3.14
-D1,2026-12-04,19:30:00,Bayern Munich,SC Paderborn,1.06,15.0,29.0
-D1,2026-12-05,14:30:00,Augsburg,1. FC Köln,2.1,4.0,2.8
-D1,2026-12-05,14:30:00,Bayer Leverkusen,Borussia Monchengladbach,1.29,6.0,7.5
-D1,2026-12-05,14:30:00,RB Leipzig,FSV Mainz 05,1.57,4.4,4.5
-D1,2026-12-05,14:30:00,Union Berlin,Hamburger SV,2.4,3.4,2.62
-D1,2026-12-05,14:30:00,SC Freiburg,TSG Hoffenheim,2.1,4.0,3.2
-D1,2026-12-05,17:30:00,Eintracht Frankfurt,Werder Bremen,2.06,4.1,3.0
-D1,2026-12-06,14:30:00,FC Schalke 04,Borussia Dortmund,4.0,3.8,1.73
-D1,2026-12-06,16:30:00,Elversberg,VfB Stuttgart,3.4,4.2,1.83
-I1,2026-11-23,19:45:00,Monza,Fiorentina,3.75,3.7,1.92
-I1,2026-11-27,19:45:00,Venezia,Bologna,3.6,3.3,2.2
-I1,2026-11-28,14:00:00,Frosinone,Parma,1.53,4.95,5.1
-I1,2026-11-28,17:00:00,Torino,Lazio,3.55,3.48,2.08
-I1,2026-11-28,19:45:00,Inter Milan,Genoa,1.3,5.8,9.3
-I1,2026-11-29,11:30:00,Udinese,Fiorentina,3.25,3.56,2.12
-I1,2026-11-29,14:00:00,Sassuolo,Napoli,4.7,4.5,1.67
-I1,2026-11-29,17:00:00,AS Roma,Monza,1.2,7.5,12.0
-I1,2026-11-29,19:45:00,Como,Juventus,2.1,3.6,3.55
-I1,2026-11-30,17:30:00,Lecce,Atalanta BC,3.55,3.7,1.86
-I1,2026-11-30,19:45:00,Cagliari,AC Milan,4.68,3.84,1.7
-I1,2026-12-04,19:45:00,Bologna,AS Roma,4.3,3.75,1.87
-I1,2026-12-05,14:00:00,Monza,Como,6.75,4.75,1.49
-I1,2026-12-05,17:00:00,Frosinone,Inter Milan,6.1,5.3,1.47
-I1,2026-12-05,19:45:00,Napoli,Lecce,1.33,4.8,8.0
-I1,2026-12-06,11:30:00,Genoa,Torino,2.25,3.2,3.35
-I1,2026-12-06,14:00:00,Lazio,Atalanta BC,1.93,3.65,3.35
-I1,2026-12-06,17:00:00,Juventus,Udinese,1.33,4.4,7.5
-I1,2026-12-06,19:45:00,AC Milan,Parma,1.27,6.0,13.0
-I1,2026-12-07,17:30:00,Venezia,Sassuolo,2.28,3.45,2.75
-I1,2026-12-07,19:45:00,Fiorentina,Cagliari,1.56,3.95,5.1
-F1,2026-11-27,19:45:00,Brest,Paris FC,3.4,3.35,2.26
-F1,2026-11-28,16:15:00,Angers,RC Lens,4.35,4.05,1.75
-F1,2026-11-28,19:45:00,Le Havre,Strasbourg,3.15,3.62,2.26
-F1,2026-11-28,19:45:00,Le Mans FC,Lille,3.99,3.46,2.02
-F1,2026-11-28,19:45:00,Paris Saint Germain,Lorient,1.21,7.45,11.5
-F1,2026-11-28,19:45:00,Nice,Troyes,1.71,4.18,4.75
-F1,2026-11-29,14:00:00,Auxerre,Marseille,4.05,4.1,1.83
-F1,2026-11-29,16:15:00,Toulouse,Rennes,2.6,3.65,2.65
-F1,2026-11-29,19:45:00,Lyon,AS Monaco,2.48,3.35,3.0
-F1,2026-12-04,19:45:00,Toulouse,Paris Saint Germain,6.4,5.0,1.5
-F1,2026-12-05,16:15:00,Lille,Auxerre,1.44,4.0,6.0
-F1,2026-12-05,19:45:00,AS Monaco,Angers,1.33,5.8,10.0
-F1,2026-12-05,19:45:00,RC Lens,Le Havre,1.48,5.0,7.0
-F1,2026-12-05,19:45:00,Paris FC,Le Mans FC,1.42,4.6,6.75
-F1,2026-12-05,19:45:00,Strasbourg,Lorient,1.96,3.25,3.4
-F1,2026-12-06,14:00:00,Troyes,Lyon,4.0,3.75,1.97
-F1,2026-12-06,16:15:00,Rennes,Brest,1.8,4.1,4.5
-F1,2026-12-06,19:45:00,Marseille,Nice,1.93,4.1,3.8
+E0,2026-12-01,20:00:00,Coventry City,Ipswich Town,2.42,3.46,3.0
+E0,2026-12-02,19:30:00,Chelsea,Crystal Palace,1.61,4.53,5.23
+E0,2026-12-02,19:30:00,Hull City,Nottingham Forest,3.95,3.55,1.95
+E0,2026-12-02,19:30:00,Manchester City,Leeds United,1.68,4.31,4.8
+E0,2026-12-02,19:30:00,Liverpool,Sunderland,1.33,5.4,9.0
+E0,2026-12-02,20:15:00,Brentford,Arsenal,4.0,3.76,1.93
+E0,2026-12-02,20:15:00,Aston Villa,Everton,1.98,3.79,3.76
+E0,2026-12-02,20:15:00,Bournemouth,Brighton and Hove Albion,2.2,3.55,3.15
+E0,2026-12-02,20:15:00,Newcastle United,Manchester United,2.3,3.97,2.87
+E0,2026-12-03,20:00:00,Tottenham Hotspur,Fulham,1.74,3.99,4.8
+E0,2026-12-05,12:30:00,Chelsea,Liverpool,3.1,3.81,2.15
+E0,2026-12-05,15:00:00,Aston Villa,Crystal Palace,1.63,4.28,4.89
+E0,2026-12-05,15:00:00,Bournemouth,Hull City,1.4,5.05,7.25
+E0,2026-12-05,15:00:00,Manchester United,Coventry City,1.47,4.89,5.95
+E0,2026-12-05,15:00:00,Leeds United,Ipswich Town,1.53,4.36,5.9
+E0,2026-12-05,17:30:00,Nottingham Forest,Brighton and Hove Albion,2.82,3.41,2.49
+E0,2026-12-05,20:00:00,Brentford,Manchester City,3.6,3.92,1.93
+E0,2026-12-06,14:00:00,Everton,Fulham,2.41,3.39,2.94
+E0,2026-12-06,14:00:00,Newcastle United,Sunderland,1.92,3.65,3.94
+E0,2026-12-06,16:30:00,Tottenham Hotspur,Arsenal,3.64,3.54,2.03
+SP1,2026-11-30,20:00:00,Espanyol,Getafe,2.13,3.09,4.14
+SP1,2026-12-02,18:00:00,Real Sociedad,Real Madrid,5.5,4.75,1.44
+SP1,2026-12-02,20:30:00,Barcelona,Atlético Madrid,1.36,5.25,6.25
+SP1,2026-12-04,20:00:00,Alavés,Espanyol,1.9,3.5,4.2
+SP1,2026-12-05,13:00:00,Real Racing Club de Santander,Deportivo La Coruña,2.3,3.75,2.9
+SP1,2026-12-05,15:15:00,Rayo Vallecano,Levante,1.8,3.85,4.2
+SP1,2026-12-05,17:30:00,Villarreal,Real Sociedad,1.75,4.4,4.0
+SP1,2026-12-05,20:00:00,Barcelona,Celta Vigo,1.13,11.5,20.0
+SP1,2026-12-06,13:00:00,CA Osasuna,Elche CF,2.07,3.73,3.52
+SP1,2026-12-06,15:15:00,Athletic Bilbao,Real Madrid,4.75,4.5,1.62
+SP1,2026-12-06,17:30:00,Getafe,Valencia,2.43,2.96,3.33
+SP1,2026-12-06,20:00:00,Atlético Madrid,Real Betis,1.59,4.45,5.13
+SP1,2026-12-07,20:00:00,Sevilla,Málaga,1.44,4.5,7.25
+SP1,2026-12-11,20:00:00,Elche CF,Sevilla,2.9,3.1,2.0
+SP1,2026-12-12,13:00:00,Levante,Alavés,2.35,3.1,2.35
+SP1,2026-12-12,15:15:00,Villarreal,Rayo Vallecano,1.52,3.8,4.1
+SP1,2026-12-12,17:30:00,Málaga,Barcelona,15.0,7.7,1.18
+SP1,2026-12-12,20:00:00,Real Betis,Real Racing Club de Santander,1.39,5.2,7.6
+SP1,2026-12-13,13:00:00,Atlético Madrid,Valencia,1.32,5.6,11.0
+SP1,2026-12-13,15:15:00,Deportivo La Coruña,Athletic Bilbao,1.06,1.02,1.06
+SP1,2026-12-13,17:30:00,Real Sociedad,Getafe,1.56,4.0,5.9
+SP1,2026-12-13,20:00:00,Real Madrid,CA Osasuna,1.1,1.01,1.06
+SP1,2026-12-14,20:00:00,Espanyol,Celta Vigo,2.35,3.0,2.4
+D1,2026-12-04,19:30:00,Bayern Munich,SC Paderborn,1.2,7.4,11.0
+D1,2026-12-05,14:30:00,Augsburg,1. FC Köln,2.08,4.2,3.25
+D1,2026-12-05,14:30:00,Bayer Leverkusen,Borussia Monchengladbach,1.27,6.3,9.0
+D1,2026-12-05,14:30:00,RB Leipzig,FSV Mainz 05,1.52,4.7,5.1
+D1,2026-12-05,14:30:00,Union Berlin,Hamburger SV,2.42,3.4,2.85
+D1,2026-12-05,14:30:00,SC Freiburg,TSG Hoffenheim,1.85,3.9,3.8
+D1,2026-12-05,17:30:00,Eintracht Frankfurt,Werder Bremen,2.1,3.85,3.1
+D1,2026-12-06,14:30:00,FC Schalke 04,Borussia Dortmund,4.75,4.23,1.7
+D1,2026-12-06,16:30:00,Elversberg,VfB Stuttgart,3.56,4.43,1.89
+D1,2026-12-11,19:30:00,Hamburger SV,FC Schalke 04,1.06,1.02,1.06
+D1,2026-12-12,14:30:00,1. FC Köln,RB Leipzig,3.7,4.2,1.83
+D1,2026-12-12,14:30:00,Borussia Dortmund,Augsburg,1.48,5.3,5.9
+D1,2026-12-12,14:30:00,SC Paderborn,Elversberg,2.2,4.0,2.96
+D1,2026-12-12,14:30:00,VfB Stuttgart,Union Berlin,1.36,6.0,7.8
+D1,2026-12-12,17:30:00,Borussia Monchengladbach,Eintracht Frankfurt,2.8,3.8,2.3
+D1,2026-12-13,14:30:00,FSV Mainz 05,SC Freiburg,2.6,3.7,2.6
+D1,2026-12-13,16:30:00,TSG Hoffenheim,Bayern Munich,4.9,5.3,1.57
+D1,2026-12-13,18:30:00,Werder Bremen,Bayer Leverkusen,1.06,1.02,1.06
+I1,2026-11-30,17:30:00,Lecce,Atalanta BC,13.0,4.8,1.38
+I1,2026-11-30,19:45:00,Cagliari,AC Milan,5.3,3.76,1.72
+I1,2026-12-04,19:45:00,Bologna,AS Roma,4.93,4.18,1.68
+I1,2026-12-05,14:00:00,Monza,Como,8.0,4.7,1.43
+I1,2026-12-05,17:00:00,Frosinone,Inter Milan,4.92,5.4,1.55
+I1,2026-12-05,19:45:00,Napoli,Lecce,1.34,5.62,8.85
+I1,2026-12-06,11:30:00,Genoa,Torino,2.27,3.22,3.53
+I1,2026-12-06,14:00:00,Lazio,Atalanta BC,1.9,3.93,3.7
+I1,2026-12-06,17:00:00,Juventus,Udinese,1.45,4.73,7.4
+I1,2026-12-06,19:45:00,AC Milan,Parma,1.22,6.7,12.0
+I1,2026-12-07,17:30:00,Venezia,Sassuolo,2.24,3.65,3.3
+I1,2026-12-07,19:45:00,Fiorentina,Cagliari,1.67,4.15,5.25
+I1,2026-12-11,19:45:00,Udinese,Frosinone,1.06,1.02,1.06
+I1,2026-12-12,14:00:00,Cagliari,Venezia,2.2,3.05,2.55
+I1,2026-12-12,17:00:00,Lecce,Sassuolo,2.74,3.55,2.42
+I1,2026-12-12,19:45:00,Como,Bologna,1.43,3.9,4.7
+I1,2026-12-13,11:30:00,Lazio,AS Roma,3.0,3.3,1.88
+I1,2026-12-13,14:00:00,Inter Milan,Torino,1.18,5.5,7.25
+I1,2026-12-13,17:00:00,Parma,Fiorentina,3.9,3.7,1.56
+I1,2026-12-13,19:45:00,Napoli,AC Milan,2.05,3.2,2.7
+I1,2026-12-14,17:30:00,Atalanta BC,Genoa,1.68,3.45,3.55
+I1,2026-12-14,19:45:00,Juventus,Monza,1.28,4.6,6.0
+F1,2026-12-04,19:45:00,Toulouse,Paris Saint Germain,5.6,4.7,1.49
+F1,2026-12-05,16:15:00,Lille,Auxerre,1.57,4.24,6.15
+F1,2026-12-05,19:45:00,AS Monaco,Angers,1.31,6.0,9.5
+F1,2026-12-05,19:45:00,RC Lens,Le Havre,1.4,5.25,7.5
+F1,2026-12-05,19:45:00,Paris FC,Le Mans FC,1.46,4.85,6.95
+F1,2026-12-05,19:45:00,Strasbourg,Lorient,2.07,3.49,3.77
+F1,2026-12-06,14:00:00,Troyes,Lyon,4.03,3.73,1.93
+F1,2026-12-06,16:15:00,Rennes,Brest,2.06,3.77,3.5
+F1,2026-12-06,19:45:00,Marseille,Nice,1.95,3.92,3.73
+F1,2026-12-11,19:45:00,Auxerre,Toulouse,3.6,3.65,2.04
+F1,2026-12-12,16:15:00,Paris Saint Germain,Paris FC,1.06,1.01,1.06
+F1,2026-12-12,19:45:00,Angers,Strasbourg,4.2,3.9,1.79
+F1,2026-12-12,19:45:00,Brest,Troyes,1.92,3.7,4.2
+F1,2026-12-12,19:45:00,Le Havre,Le Mans FC,2.62,3.55,2.56
+F1,2026-12-12,19:45:00,Nice,RC Lens,2.22,3.45,2.65
+F1,2026-12-13,14:00:00,Lorient,Lille,3.4,3.1,2.36
+F1,2026-12-13,16:15:00,Rennes,AS Monaco,2.4,3.7,2.84
+F1,2026-12-13,19:45:00,Lyon,Marseille,1.92,3.48,3.2
